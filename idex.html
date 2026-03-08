@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+ <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ["Bree Serif"]
+                    }
+                }
+            }
+        };
+    </script>
+<body>
+    <div class=" bg-blue-600 flex flex-col items-center min-h-screen p-20">
+       <h1 class=" text-white font-bold text-2xl">Zest<span class="text-yellow">Pay</span></h1>
+       <p class="text-white text-xs">Pay Fast</p>
+       <div class="flex flex-row mt-8 items-center gap-6">
+       <h1 class = "text-sm text-white">240M+</h1>
+       <h1 class = "text-sm text-white">5.2M+</h1>
+       <h1 class = "text-sm text-white">4.5*</h1>
+       <h1 class = "text-sm text-white">4.7*</h1>
+       </div>
+       <div class = "text-white text-xs flex flex-row  items-center font-thin gap-4">
+       <p>  Users</p>
+       <p>  parters</p>
+       <p>  pay store</p>
+       <p>  app store</p>
+       </div>
+    </div>
+    
+    
+</body>
+</html>
